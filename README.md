@@ -1,16 +1,26 @@
-## Hi there 👋
+# 안녕하세요, 이나영입니다 👋
+# はじめまして、イ・ナヨンです
 
-<!--
-**na09660hh/na09660hh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇰🇷 한국 영진전문대학교 컴퓨터정보계열 2학년입니다. 일본 IT 기업의 엔지니어를 목표로 공부하고 있습니다.  
+🇯🇵 韓国の永進専門大学校コンピュータ情報系列の2年生です。日本のIT企業でエンジニアとして働くことを目指して勉強しています。
 
-Here are some ideas to get you started:
+## 🙋 자기소개 / 自己紹介
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| | 한국어 | 日本語 |
+|---|---|---|
+| 이름 / 名前 | 이나영 | イ・ナヨン（Lee Nayoung） |
+| 소속 / 所属 | 영진전문대학교 컴퓨터정보계열 2학년 | 永進専門大学校 コンピュータ情報系列 2年 |
+| 관심 분야 / 興味のある分野 | 웹 개발, CCNA, DB | Web開発、CCNA、DB |
+| 목표 / 目標 | 일본 IT 기업의 엔지니어 | 日本のIT企業でエンジニアになること |
+
+## 📚 지금 공부하고 있는 것 / 現在学習中のこと
+
+- CCNA · AWS
+- Git · GitHub
+- AI 에이전트와 함께 개발하기 / AIエージェントと一緒に開発する方法（Google Antigravity, Gemini）
+- 일본어 (JLPT N1 준비 중) / 日本語（JLPT N1の合格を目指しています）
+
+## 📫 연락처 / 連絡先
+
+- GitHub: https://github.com/na09660hh
+- Email: na09660hh@users.noreply.github.com
